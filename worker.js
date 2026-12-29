@@ -480,7 +480,7 @@ self.onmessage = function(e) {
       const fams = new Set();
       for (const t of TEMPLATES) fams.add(t.family);
       log('info', `环境就绪: 覆盖 ${fams.size} 个字体族`);
-      log('info', `兼容层: ${isLegacy ? 'iOS 9-17' : 'iOS 18-26'} | 输出: ${isTTF ? 'TTF' : 'TTC'}`);
+      log('info', `兼容层: ${isLegacy ? 'iOS 9-17' : 'iOS 18-27'} | 输出: ${isTTF ? 'TTF' : 'TTC'}`);
 
       const total = srcFiles.length;
       for (let si = 0; si < total; si++) {
